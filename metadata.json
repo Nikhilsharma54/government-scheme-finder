@@ -1,0 +1,6 @@
+{
+  "name": "Government Scheme Finder",
+  "description": "AI-powered Indian Government Scheme Finder helping citizens discover Central and State welfare, agriculture, education, healthcare, and entrepreneurship schemes in English and Hindi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
